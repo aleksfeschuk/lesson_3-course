@@ -1,0 +1,109 @@
+@import url(reset.css);
+
+
+.header_title {
+    color: #000;  
+}                 
+.header_nav .nav_link { 
+    color: slateblue; 
+}
+
+
+#general      { 
+    color: blue; 
+}   
+#history      { 
+    color: green; 
+}
+#architecture { 
+    color: brown; 
+}
+#notables     { 
+    color: blueviolet; 
+}
+#today        { 
+    color: red; 
+}
+
+
+.section__title { 
+    color: #000; 
+}                  
+.block__title   { 
+    color: grey; 
+}               
+.block__text,
+.card__text,
+.section__text  { 
+    color: blue; 
+}                  
+
+.section .list li { 
+    color: brown; 
+}
+.section a { 
+    color: red; 
+}                        
+
+
+.section__history > .block { 
+    color: brown; 
+}      
+.section__history + .section__architecture { 
+    color: pink; 
+} 
+.section__architecture ~ .section__notables { 
+    color: blueviolet; 
+} 
+
+
+.nav_link:hover  { 
+    color: red; 
+}
+.nav_link:active { 
+    color: pink; 
+}
+.nav_link:visited{ 
+    color: slateblue; 
+}
+
+.list li:first-child { 
+    color: red; 
+}
+.list li:last-child  { 
+    color: yellow; 
+}
+.list li:nth-child(2){ 
+    color: blue; 
+}
+.list li:nth-child(odd){ 
+    color: green; 
+}
+.list li:nth-child(even){ 
+    color: brown; 
+}
+
+.block__text::first-line   { 
+    color: #000; 
+}
+.block__text::first-letter { 
+    color: #000; 
+}
+
+
+a[href^="#"] { 
+    color: slateblue; }                
+img[alt=""] { 
+    color: orange; 
+}                  
+
+
+.footer__copy { 
+    color: blueviolet; 
+}
+.footer__nav .footer__link { 
+    color: slateblue; 
+}
+.footer__nav .footer__link:hover { 
+    color: red; 
+}
